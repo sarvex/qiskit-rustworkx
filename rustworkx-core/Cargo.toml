@@ -14,7 +14,7 @@ keywords = ["graph"]
 ahash = "0.8.0"
 fixedbitset = "0.4.2"
 petgraph = "0.6.3"
-rand = "0.8.5"
+rand = "0.9.3"
 rand_pcg = "0.3.1"
 rayon = "1.6"
 num-traits = "0.2"
@@ -30,4 +30,4 @@ version = "1.9"
 features = ["rayon"]
 
 [dev-dependencies]
-rand = "0.8"
+rand = "0.9"
